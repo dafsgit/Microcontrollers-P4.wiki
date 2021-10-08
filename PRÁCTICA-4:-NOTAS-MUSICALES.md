@@ -1,9 +1,19 @@
 # **Resumen**
+En esta cuarta práctica de laboratorio se desarrolló un sistema basado en microcontrolador que nos permitía instrumentar una bocina o unos audífonos para posteriormente reproducir 3 diferentes melodías. De esta forma, continuamos con objetivos impuestos en la práctica 3 de dar uso de puertos, interrupciones y timers en sistemas donde nos enfocamos en el tiempo de respuesta.
+
+Para la selección de las melodías se asignó un _push button_ a cada una, teniendo 3 en total, a los cuáles se les asignaría los únicos 3 pines de entrada. Al seleccionar la melodía, esta se reproduce por un medio, el cuál sería el _buzzer_, el único componente para el que se asignó un pin de salida.
+
+Al momento de presionar determinado _push button_, dentro de la lógica impuesta por el programa, esta acción llamaría a una función que determinaría una secuencia escrita dentro de un arreglo de letras correspondientes a las notas a tocar. Para interpretar las letras correspondientes a las notas, se da uso de una función que, de acuerdo con la letra en turno, determinaría la frecuencia de la nota que se reproduce.
+
+Una vez más, fue utilizado el software _MPLAB X IDE_ para programar este sistema escrito en lenguaje C. Posteriormente se comprobó el funcionamiento en el software de simulación _Proteus_ para finalmente implementarlo de manera física.
 
 
 # **Conceptos básicos**
 ### _Lenguaje de programación C_
-Lenguaje de medio nivel que dispone de las estructuras típicas de los lenguajes de alto nivel pero, a su vez, dispone de construcciones del lenguaje que permiten un control a bajo nivel. Con el se desarrollan tanto aplicaciones como sistemas operativos a la vez que forma la base de otros lenguajes más actuales como Java, C++ o C#.  
+Lenguaje de medio nivel que dispone de las estructuras típicas de los lenguajes de alto nivel pero, a su vez, dispone de construcciones del lenguaje que permiten un control a bajo nivel. Con el se desarrollan tanto aplicaciones como sistemas operativos a la vez que forma la base de otros lenguajes más actuales como Java, C++ o C#. 
+
+### _Transductores electroacústicos_
+Es un dispositivo que transforma la energía eléctrica en acústica.
 
 
 # **Materiales**
