@@ -13,7 +13,7 @@ Una vez más, fue utilizado el software _MPLAB X IDE_ para programar este sistem
 Lenguaje de medio nivel que dispone de las estructuras típicas de los lenguajes de alto nivel pero, a su vez, dispone de construcciones del lenguaje que permiten un control a bajo nivel. Con el se desarrollan tanto aplicaciones como sistemas operativos a la vez que forma la base de otros lenguajes más actuales como Java, C++ o C#. 
 
 ### _Transductores electroacústicos_
-Es un dispositivo que transforma la energía eléctrica en acústica.
+Es un dispositivo que transforma la energía eléctrica en acústica, o al revés. Estos son conocidos por todos en 2 tipos, micrófonos y altavoces. Un tipo de altavoz es un _buzzer_ (zumbador), el cuál al suministrar determinado voltaje produce un sonido a partir de un zumbido continuo o intermitente de un mismo tono.
 
 
 # **Materiales**
