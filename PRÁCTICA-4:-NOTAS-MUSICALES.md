@@ -23,6 +23,10 @@ Es un dispositivo que transforma la energía eléctrica en acústica, o al revé
 
  3) Resistencias de 10k ohms: componente eléctrico utilizado para reducir la cantidad de corriente que pasa a través de un conductor.
 
+ 4) Push button: componente eléctrico que realiza cierta función al presionarse, puesto que permite o evita el paso de corriente.
+
+ 5) Bocina: dispositivo capaz de transformar la energía eléctrica en energía acústica.
+
 # **Descripción**
 El propósito de esta práctica es reproducir canciones usando timers.
 Se utilizaron 3 push buttons para seleccionar la canción que se quiere escuchar. Por este motivo, los pines RD1, RD2 y RD3 del PIC18F4550 se asignaron como entradas y sólo el pin RD0 como salida, pues por ahí se conectará la bocina o buzzer. Para delimitar los periodos de cada nota se utilizó Timer 0 del microcontrolador.
@@ -130,4 +134,5 @@ Una vez que se verificó que las frecuencias fueran las correctas para cada nota
 
 # **Conclusiones**
 
+Durante esta práctica presentamos muchas problemáticas para lograr que la bocina reproduciera los sonidos de las notas programadas. En el caso de la simulación en Proteus resolvimos el obstáculo al aumentar el valor de las resistencias de las bocinas. Por otro lado, para lograr la implementación física tuvimos aún más problemas, pues al ...
 
