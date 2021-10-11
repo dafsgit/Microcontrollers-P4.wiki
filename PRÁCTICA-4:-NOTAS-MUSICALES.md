@@ -129,7 +129,7 @@ El esquemático del circuito se ve así:
 
 Una vez que se verificó que las frecuencias fueran las correctas para cada nota, el circuito se armó en físico, programando el PIC18F4550 con ayuda del Pickit 3 (o el programador universal que se encuentra en el laboratorio) y MPLAB X IPE.
 
-***********funcionamiento en físico
+El funcionamiento del circuito se puede ver al dar clic [AQUÍ](https://youtu.be/u4xxSOWGzTU). En la primera parte del vídeo, se puede apreciar cómo cambia la frecuencia de la señal dependiendo de la nota que esté sonando en ese momento. En la segunda parte se aprecia una de las canciones programadas; se amplificó un poco el audio, ya que el buzzer suena muy bajo. Encontramos que sin ponerle una resistencia en serie, el circuito no funciona. Sin embargo, si le colocamos una resistencia muy grande (10k ohms), el buzzer suena muy poquito. Para que se alcanzara a distinguir el cambio de nota, utilizamos una resistencia de 330 ohms.
 
 
 # **Conclusiones**
