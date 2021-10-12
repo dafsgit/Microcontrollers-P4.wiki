@@ -134,5 +134,7 @@ El funcionamiento del circuito se puede ver al dar clic [AQUÍ](https://youtu.be
 
 # **Conclusiones**
 
-Durante esta práctica presentamos muchas problemáticas para lograr que la bocina reproduciera los sonidos de las notas programadas. En el caso de la simulación en Proteus resolvimos el obstáculo al aumentar el valor de las resistencias de las bocinas. Por otro lado, para lograr la implementación física tuvimos aún más problemas, pues al ...
+Durante esta práctica presentamos muchas problemáticas para lograr que la bocina reproduciera los sonidos de las notas programadas: 
+En el caso de la simulación en Proteus resolvimos el obstáculo al aumentar el valor de las resistencias de las bocinas. 
+Por otro lado, para lograr la implementación física tuvimos aún más problemas, pues las configuraciones de los bits generadas en MPLAB no eran establecidas al cargar los archivos. Para solucionar esta falta de asignación, programamos los bits en el programador universal directamente.
 
